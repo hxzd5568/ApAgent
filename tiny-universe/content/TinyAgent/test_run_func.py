@@ -1,0 +1,1 @@
+"import datetime\n\ncurrent_time = datetime.datetime.now()\nprint(\"当前时间:\", current_time
